@@ -1,1 +1,1 @@
-export const API_URL = "http://10.146.253.173:8000";
+export const API_URL = process.env.EXPO_PUBLIC_API_URL ?? "http://10.146.253.173:8000";
