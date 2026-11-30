@@ -1,0 +1,297 @@
+{
+ "log": [
+  {
+   "round": 0,
+   "caught_early": 0.6225,
+   "late": 0.32,
+   "false_alarm": 0.0,
+   "sneaky": 0.24
+  },
+  {
+   "round": 1,
+   "caught_early": 0.6475,
+   "late": 0.285,
+   "false_alarm": 0.0,
+   "sneaky": 0.24
+  },
+  {
+   "round": 2,
+   "caught_early": 0.8025,
+   "late": 0.1575,
+   "false_alarm": 0.0,
+   "sneaky": 0.22
+  },
+  {
+   "round": 3,
+   "caught_early": 0.7975,
+   "late": 0.1625,
+   "false_alarm": 0.0,
+   "sneaky": 0.22
+  },
+  {
+   "round": 4,
+   "caught_early": 0.7775,
+   "late": 0.165,
+   "false_alarm": 0.0,
+   "sneaky": 0.22
+  },
+  {
+   "round": 5,
+   "caught_early": 0.835,
+   "late": 0.1325,
+   "false_alarm": 0.0,
+   "sneaky": 0.22
+  },
+  {
+   "round": 6,
+   "caught_early": 0.8275,
+   "late": 0.1125,
+   "false_alarm": 0.0,
+   "sneaky": 0.26
+  },
+  {
+   "round": 7,
+   "caught_early": 0.8175,
+   "late": 0.12,
+   "false_alarm": 0.0,
+   "sneaky": 0.26
+  },
+  {
+   "round": 8,
+   "caught_early": 0.72,
+   "late": 0.1775,
+   "false_alarm": 0.0,
+   "sneaky": 0.32
+  },
+  {
+   "round": 9,
+   "caught_early": 0.7475,
+   "late": 0.16,
+   "false_alarm": 0.0,
+   "sneaky": 0.32
+  },
+  {
+   "round": 10,
+   "caught_early": 0.7525,
+   "late": 0.145,
+   "false_alarm": 0.0,
+   "sneaky": 0.32
+  },
+  {
+   "round": 11,
+   "caught_early": 0.7775,
+   "late": 0.125,
+   "false_alarm": 0.0,
+   "sneaky": 0.32
+  },
+  {
+   "round": 12,
+   "caught_early": 0.6525,
+   "late": 0.205,
+   "false_alarm": 0.0,
+   "sneaky": 0.41
+  },
+  {
+   "round": 13,
+   "caught_early": 0.605,
+   "late": 0.2025,
+   "false_alarm": 0.0,
+   "sneaky": 0.41
+  },
+  {
+   "round": 14,
+   "caught_early": 0.83,
+   "late": 0.125,
+   "false_alarm": 0.0,
+   "sneaky": 0.41
+  },
+  {
+   "round": 15,
+   "caught_early": 0.805,
+   "late": 0.1425,
+   "false_alarm": 0.0,
+   "sneaky": 0.41
+  },
+  {
+   "round": 16,
+   "caught_early": 0.705,
+   "late": 0.1975,
+   "false_alarm": 0.0,
+   "sneaky": 0.47
+  },
+  {
+   "round": 17,
+   "caught_early": 0.63,
+   "late": 0.2275,
+   "false_alarm": 0.0,
+   "sneaky": 0.53
+  },
+  {
+   "round": 18,
+   "caught_early": 0.69,
+   "late": 0.2,
+   "false_alarm": 0.0,
+   "sneaky": 0.53
+  },
+  {
+   "round": 19,
+   "caught_early": 0.7125,
+   "late": 0.135,
+   "false_alarm": 0.0,
+   "sneaky": 0.53
+  },
+  {
+   "round": 20,
+   "caught_early": 0.725,
+   "late": 0.145,
+   "false_alarm": 0.0,
+   "sneaky": 0.53
+  },
+  {
+   "round": 21,
+   "caught_early": 0.6075,
+   "late": 0.215,
+   "false_alarm": 0.0,
+   "sneaky": 0.62
+  },
+  {
+   "round": 22,
+   "caught_early": 0.5775,
+   "late": 0.2125,
+   "false_alarm": 0.0,
+   "sneaky": 0.66
+  },
+  {
+   "round": 23,
+   "caught_early": 0.5725,
+   "late": 0.2,
+   "false_alarm": 0.0,
+   "sneaky": 0.66
+  },
+  {
+   "round": 24,
+   "caught_early": 0.54,
+   "late": 0.195,
+   "false_alarm": 0.0,
+   "sneaky": 0.66
+  },
+  {
+   "round": 25,
+   "caught_early": 0.5875,
+   "late": 0.1825,
+   "false_alarm": 0.0,
+   "sneaky": 0.66
+  },
+  {
+   "round": 26,
+   "caught_early": 0.5325,
+   "late": 0.19,
+   "false_alarm": 0.0,
+   "sneaky": 0.66
+  },
+  {
+   "round": 27,
+   "caught_early": 0.5275,
+   "late": 0.2075,
+   "false_alarm": 0.0,
+   "sneaky": 0.66
+  },
+  {
+   "round": 28,
+   "caught_early": 0.5875,
+   "late": 0.1825,
+   "false_alarm": 0.0,
+   "sneaky": 0.66
+  },
+  {
+   "round": 29,
+   "caught_early": 0.6475,
+   "late": 0.1475,
+   "false_alarm": 0.0,
+   "sneaky": 0.66
+  },
+  {
+   "round": 30,
+   "caught_early": 0.41,
+   "late": 0.105,
+   "false_alarm": 0.0,
+   "sneaky": 0.82
+  },
+  {
+   "round": 31,
+   "caught_early": 0.17,
+   "late": 0.1125,
+   "false_alarm": 0.0,
+   "sneaky": 0.92
+  },
+  {
+   "round": 32,
+   "caught_early": 0.0,
+   "late": 0.0,
+   "false_alarm": 0.0,
+   "sneaky": 1
+  },
+  {
+   "round": 33,
+   "caught_early": 0.0,
+   "late": 0.0,
+   "false_alarm": 0.0,
+   "sneaky": 1.0
+  },
+  {
+   "round": 34,
+   "caught_early": 0.0,
+   "late": 0.0,
+   "false_alarm": 0.0,
+   "sneaky": 1.0
+  },
+  {
+   "round": 35,
+   "caught_early": 0.0075,
+   "late": 0.0,
+   "false_alarm": 0.0,
+   "sneaky": 1.0
+  },
+  {
+   "round": 36,
+   "caught_early": 0.0,
+   "late": 0.0,
+   "false_alarm": 0.0,
+   "sneaky": 1.0
+  },
+  {
+   "round": 37,
+   "caught_early": 0.0,
+   "late": 0.0025,
+   "false_alarm": 0.0,
+   "sneaky": 1.0
+  },
+  {
+   "round": 38,
+   "caught_early": 0.0,
+   "late": 0.0,
+   "false_alarm": 0.0,
+   "sneaky": 1
+  },
+  {
+   "round": 39,
+   "caught_early": 0.0,
+   "late": 0.0,
+   "false_alarm": 0.0,
+   "sneaky": 1
+  }
+ ],
+ "defender": {
+  "authority": 0.14348490724761137,
+  "threat": 0.4515189247598517,
+  "isolation": 0.12058438682326811,
+  "money": 0.6136841886045826,
+  "urgency": 0.45217354289923634,
+  "thr": 0.5056404001327199,
+  "min": 1
+ },
+ "scammer": {
+  "sneaky": 1,
+  "urgent": 0.23168703760202003
+ }
+}
